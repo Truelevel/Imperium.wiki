@@ -1,7 +1,3 @@
 ## Welcome to the Imperium wiki!
 
-Content:
->Basic
->Cities
->Tiles
->Buildings
+Imperium its a 2d turn based strategy game. 
