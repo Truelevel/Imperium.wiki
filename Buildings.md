@@ -14,14 +14,14 @@ A sawmill is a facility where logs are cut into lumber. Its basical building, wh
 
 An actual place where buyers and sellers interact to trade goods. Its basical building, which helps to increase gold income at the city.
 
-Basical buildings formuls:
+###Formulas for basical buildings:
 
 level = level of building
 
 Output: 
-level * (6 + level * 4)  (granary: food, sawmill: production, market: gold)
+_level * (6 + level * 4)_  (granary: food, sawmill: production, market: gold)
 
 Cost:
-level * 40 * (1 + (level - 1) * 0.85)  (production)
+_level * 40 * (1 + (level - 1) * 0.85)_  (production)
 
-Maintance = level (gold)
+_Maintance = level_ (gold)
